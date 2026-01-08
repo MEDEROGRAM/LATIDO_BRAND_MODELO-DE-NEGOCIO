@@ -1,0 +1,1246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LATIDO | Brand & Business Deck</title>
+    <!-- Google Fonts: Archivo (Titulares) y Inter (Cuerpo) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        // Smooth scrolling script
+        document.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+        });
+    </script>
+    <style>
+        :root {
+            --color-oyster: #F0F0EE;
+            --color-carbon: #1C1C1E;
+            --color-orange: #FF4500;
+        }
+        body {
+            background-color: var(--color-oyster);
+            color: var(--color-carbon);
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+            padding-top: 60px; /* Espacio para el header fijo */
+        }
+        h1, h2, h3, .brand-font {
+            font-family: 'Archivo', sans-serif;
+        }
+        .bg-oyster { background-color: var(--color-oyster); }
+        .bg-carbon { background-color: var(--color-carbon); }
+        .bg-orange { background-color: var(--color-orange); }
+        .text-oyster { color: var(--color-oyster); }
+        .text-carbon { color: var(--color-carbon); }
+        .text-orange { color: var(--color-orange); }
+        
+        .card-shadow {
+            box-shadow: 0 20px 40px -10px rgba(0,0,0,0.1);
+        }
+        
+        /* Efecto de imagen editorial */
+        .editorial-img-container {
+            position: relative;
+            overflow: hidden;
+        }
+        .editorial-img-container::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to top, rgba(0,0,0,0.5), transparent);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        .editorial-img-container:hover::after {
+            opacity: 1;
+        }
+        
+        /* Hide scrollbar for chrome/safari/opera */
+        .no-scrollbar::-webkit-scrollbar {
+          display: none;
+        }
+        /* Hide scrollbar for IE, Edge and Firefox */
+        .no-scrollbar {
+          -ms-overflow-style: none;  /* IE and Edge */
+          scrollbar-width: none;  /* Firefox */
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-orange selection:text-white">
+
+    <!-- NUEVO HEADER DE NAVEGACIÓN (STICKY & MOBILE RESPONSIVE) -->
+    <nav class="fixed top-0 left-0 w-full z-50 bg-oyster/95 backdrop-blur-md border-b border-gray-200 transition-all duration-300 shadow-sm">
+        <div class="max-w-[1400px] mx-auto px-4 md:px-6 h-16 flex justify-between items-center gap-4">
+            <!-- Brand Logo -->
+            <a href="#" class="flex-shrink-0">
+                <img src="https://i.postimg.cc/SxjbD8Qq/Recurso-40HYP.png" alt="Latido Header Logo" class="h-5 md:h-8 object-contain hover:opacity-80 transition-opacity">
+            </a>
+
+            <!-- Menu Links (Desktop & Mobile Scrollable) -->
+            <div class="flex-1 overflow-x-auto no-scrollbar flex items-center justify-end md:justify-center px-4">
+                <div class="flex gap-6 md:gap-8 text-[10px] font-mono font-bold tracking-widest uppercase whitespace-nowrap">
+                    <a href="#manifesto" class="hover:text-orange transition-colors">Concepto</a>
+                    <a href="#system" class="hover:text-orange transition-colors">Sistema</a>
+                    <a href="#product" class="hover:text-orange transition-colors">Producto</a>
+                    <a href="#business" class="hover:text-orange transition-colors">Negocio</a>
+                </div>
+            </div>
+
+            <!-- CTA -->
+            <a href="#contact" class="flex-shrink-0 bg-carbon text-white text-[10px] font-bold px-3 py-2 md:px-4 uppercase tracking-widest hover:bg-orange transition-colors rounded-sm">
+                Invest
+            </a>
+        </div>
+    </nav>
+
+    <!-- 1. INTRODUCCIÓN / PORTADA -->
+    <header id="manifesto" class="min-h-[85vh] flex flex-col justify-between p-6 md:p-12 border-b border-gray-300 relative">
+        <nav class="flex justify-between items-start pt-8">
+            <div class="text-xs font-mono tracking-widest uppercase">
+                Latido Brand Group<br>System V3.7 (Mobile Fix)
+            </div>
+            <div class="text-xs font-mono tracking-widest uppercase text-right">
+                Confidential<br>Investor Deck
+            </div>
+        </nav>
+
+        <div class="max-w-6xl mt-12 md:mt-0">
+            <p class="text-orange font-mono mb-4 text-sm">/// EST. 2026 — MANIFIESTO</p>
+            <h1 class="text-5xl md:text-8xl lg:text-9xl font-black uppercase tracking-tighter leading-[0.9] mb-8">
+                Nacido Para<br>Trascender<span class="text-orange">.</span>
+            </h1>
+            
+            <div class="flex flex-col md:flex-row gap-8 items-start md:items-center">
+                <p class="text-lg md:text-xl font-light max-w-xl leading-relaxed opacity-80 border-l-2 border-orange pl-6">
+                    Una intersección entre la biología humana y la ingeniería de precisión. 
+                    Ropa diseñada para acompañar el pulso de la vida en el trópico.
+                </p>
+                <div class="hidden md:block h-px w-24 bg-black/20"></div>
+                <span class="font-mono text-xs opacity-50">REF: STRATEGY_DOC_02</span>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 border-t border-black pt-6 mt-16">
+            <div class="group cursor-pointer">
+                <span class="block font-bold text-sm uppercase group-hover:text-orange transition-colors">01 / Fase 1</span>
+                <span class="text-sm opacity-60">Kids (Growth)</span>
+            </div>
+            <div class="group cursor-pointer">
+                <span class="block font-bold text-sm uppercase group-hover:text-orange transition-colors">02 / Fase 2</span>
+                <span class="text-sm opacity-60">Sport (Performance)</span>
+            </div>
+            <div class="group cursor-pointer">
+                <span class="block font-bold text-sm uppercase group-hover:text-orange transition-colors">03 / Fase 3</span>
+                <span class="text-sm opacity-60">Lifestyle (Balance)</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. GÉNESIS DEL CONCEPTO -->
+    <section id="system" class="p-6 md:p-12 max-w-[1400px] mx-auto my-12">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-start">
+            <div class="md:col-span-4 sticky top-24">
+                <span class="text-xs font-mono uppercase tracking-widest text-orange mb-4 block">01. Génesis (Origen)</span>
+                <h2 class="text-4xl md:text-6xl font-bold brand-font mb-6 leading-none tracking-tight">Ritmo<br>Estructural</h2>
+                <p class="text-lg leading-relaxed opacity-70 mb-8">
+                    El concepto no nace de la emoción romántica, sino de la función biológica. 
+                    Analizamos las ondas sonoras de un latido y la estructura secuencial del crecimiento.
+                </p>
+                <div class="bg-white p-6 card-shadow border border-gray-100">
+                    <p class="font-mono text-xs text-gray-400 mb-3 uppercase tracking-wider">Conceptos Clave</p>
+                    <ul class="grid grid-cols-1 lg:grid-cols-3 gap-4 font-bold text-xs leading-tight">
+                        <li class="flex items-center gap-2">
+                            <span class="w-2 h-2 bg-orange rounded-full flex-shrink-0"></span> 
+                            <span>Frecuencia Cardíaca</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="w-2 h-2 bg-black rounded-full flex-shrink-0"></span> 
+                            <span>Bloques de Construcción</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="w-2 h-2 bg-black rounded-full flex-shrink-0"></span> 
+                            <span>Movimiento Ascendente</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="md:col-span-8 grid grid-cols-2 gap-4">
+                <!-- FIG A: ESTRUCTURA -->
+                <div class="aspect-[3/4] editorial-img-container bg-gray-200 relative group">
+                    <img src="https://i.postimg.cc/5NjG8J2N/Recurso-36HYP.png" alt="Estructura Abstracta Digital Latido" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                    <div class="absolute bottom-4 left-4 bg-white px-3 py-1 text-xs font-mono font-bold">FIG A: ESTRUCTURA</div>
+                </div>
+                <!-- FIG B: FRECUENCIA -->
+                <div class="aspect-[3/4] editorial-img-container bg-gray-900 relative mt-12 group">
+                    <img src="https://i.postimg.cc/SNj5c4xS/Recurso-34HYP.png" alt="Frecuencia y Ritmo Latido" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                    <div class="absolute top-4 right-4 bg-orange text-white px-3 py-1 text-xs font-mono font-bold">FIG B: FRECUENCIA</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. ANATOMÍA DEL ICONO -->
+    <section class="bg-white py-20 border-y border-gray-200">
+        <div class="max-w-[1400px] mx-auto px-6">
+            <div class="mb-12 flex flex-col md:flex-row justify-between items-end border-b border-gray-100 pb-8">
+                <div>
+                    <span class="text-xs font-mono uppercase tracking-widest text-orange">02. El Símbolo (Ingeniería)</span>
+                    <h2 class="text-5xl font-bold brand-font mt-2 tracking-tight">Ingeniería & Construcción</h2>
+                </div>
+                <div class="hidden md:block max-w-xs text-right opacity-60 text-sm">
+                    Decodificando el ADN visual de la marca.<br>Proporción Áurea y Retícula Modular.
+                </div>
+            </div>
+
+            <div class="bg-oyster/30 rounded-sm border border-gray-200 p-8 mb-16 relative overflow-hidden">
+                <div class="absolute top-0 left-0 bg-carbon text-white px-4 py-1 text-[10px] font-mono tracking-widest uppercase z-10">
+                    System Construction Grid
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                    <div class="relative group">
+                        <div class="mb-4 relative border border-gray-200 bg-white p-6">
+                            <div class="absolute inset-0 grid grid-cols-12 grid-rows-12 opacity-5 pointer-events-none">
+                                <div class="border border-blue-500/20"></div><div class="border border-blue-500/20"></div>
+                                <div class="border border-blue-500/20"></div><div class="border border-blue-500/20"></div>
+                            </div>
+                            <img src="https://i.postimg.cc/nhnkpjBb/Recurso-24HYP.png" alt="Grilla Construcción Icono" class="w-full h-auto object-contain mix-blend-multiply opacity-90 hover:opacity-100 transition-opacity duration-500">
+                        </div>
+                        <div class="flex justify-between items-end border-t border-gray-300 pt-3">
+                            <div>
+                                <h4 class="font-bold brand-font uppercase text-sm">Fig 1.0: Isotype Grid</h4>
+                                <p class="text-[10px] font-mono opacity-60 max-w-[200px]">Construcción modular basada en repetición y ángulo de 45°.</p>
+                            </div>
+                            <span class="text-orange font-mono text-xs">REF: 24-HYP</span>
+                        </div>
+                    </div>
+                    <div class="relative group">
+                        <div class="mb-4 relative border border-gray-200 bg-white p-6">
+                            <img src="https://i.postimg.cc/xdBnbbvH/Recurso-26HYP.png" alt="Grilla Construcción Logotipo" class="w-full h-auto object-contain mix-blend-multiply opacity-90 hover:opacity-100 transition-opacity duration-500">
+                        </div>
+                        <div class="flex justify-between items-end border-t border-gray-300 pt-3">
+                            <div>
+                                <h4 class="font-bold brand-font uppercase text-sm">Fig 2.0: Wordmark Grid</h4>
+                                <p class="text-[10px] font-mono opacity-60 max-w-[200px]">Espaciado kerning óptico y alineación geométrica.</p>
+                            </div>
+                            <span class="text-orange font-mono text-xs">REF: 26-HYP</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-px h-full bg-gray-300 hidden md:block"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- Concepto 1: Repetición (IMAGEN CORREGIDA) -->
+                <div class="group">
+                    <div class="aspect-square bg-gray-100 overflow-hidden relative mb-4 border border-gray-200">
+                        <img src="https://images.unsplash.com/photo-1494145904049-0dca59b4bbad?q=80&w=1000&auto=format&fit=crop" alt="Arquitectura Repetitiva Brutalista" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500">
+                        <div class="absolute top-0 left-0 bg-black text-white px-2 py-1 text-xl font-black brand-font">01</div>
+                    </div>
+                    <h3 class="text-xl font-bold uppercase brand-font mb-2">Secuencia "L"</h3>
+                    <p class="text-sm opacity-70 leading-relaxed border-t border-black pt-2">
+                        Como bloques de construcción o una onda sonora. La repetición crea ritmo visual y simboliza el <strong>crecimiento constante</strong> de un niño o la disciplina de un atleta (reps).
+                    </p>
+                </div>
+
+                <!-- Concepto 2: Ángulo de Avance (IMAGEN NUEVA DE SPRINTER) -->
+                <div class="group">
+                    <div class="aspect-square bg-gray-100 overflow-hidden relative mb-4 border border-gray-200">
+                        <img src="https://images.unsplash.com/photo-1599058945522-28d584b6f0ff?q=80&w=1000&auto=format&fit=crop" alt="Sprinter Starting 45 Degrees" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500">
+                        <div class="absolute top-0 left-0 bg-orange text-white px-2 py-1 text-xl font-black brand-font">02</div>
+                    </div>
+                    <h3 class="text-xl font-bold uppercase brand-font mb-2">Inclinación 45°</h3>
+                    <p class="text-sm opacity-70 leading-relaxed border-t border-orange pt-2">
+                        La postura biomecánica de la aceleración. El logo no está estático; se inclina hacia la derecha, indicando dinámicamente <strong>progreso, velocidad y futuro</strong>.
+                    </p>
+                </div>
+
+                <!-- Concepto 3: Origen Orgánico (SE MANTIENE IGUAL, YA QUE FUNCIONA) -->
+                <div class="group">
+                    <div class="aspect-square bg-gray-100 overflow-hidden relative mb-4 border border-gray-200">
+                        <img src="https://images.unsplash.com/photo-1618172193763-c511deb635ca?q=80&w=1000&auto=format&fit=crop" alt="Organic Genesis Abstract" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500 contrast-125">
+                        <div class="absolute top-0 left-0 bg-black text-white px-2 py-1 text-xl font-black brand-font">03</div>
+                    </div>
+                    <h3 class="text-xl font-bold uppercase brand-font mb-2">Génesis (Espacio Negativo)</h3>
+                    <p class="text-sm opacity-70 leading-relaxed border-t border-black pt-2">
+                        El corazón no es literal, es el resultado del espacio entre las formas. Representa el <strong>núcleo vital</strong>, el punto de inicio donde nace la vida y la pasión.
+                    </p>
+                </div>
+
+            </div>
+            <p class="mt-6 text-[10px] md:text-xs font-mono opacity-50 max-w-3xl">
+                // NOTA TÉCNICA: El área de protección (indicada en gris) se define proporcionalmente a la altura del elemento constructivo "L". Ningún elemento gráfico ajeno a la marca debe invadir este perímetro.
+            </p>
+        </div>
+    </section>
+
+    <!-- 4. LOGOTIPO Y VARIANTES -->
+    <section class="p-6 md:p-12 max-w-[1400px] mx-auto my-12">
+        <div class="flex flex-col md:flex-row justify-between items-end mb-12">
+            <div class="max-w-2xl">
+                <span class="text-xs font-mono uppercase tracking-widest text-orange block mb-4">03. Logotipo (Wordmark)</span>
+                <h3 class="text-3xl md:text-4xl font-bold brand-font mb-4">Síntesis Magistral</h3>
+                <p class="text-lg opacity-70 leading-relaxed">
+                    Más que una letra, es una declaración de principios. La sucesión rítmica de "L" se corta con precisión quirúrgica a 45°, creando un volumen tridimensional que avanza perpetuamente. 
+                    <br><br>
+                    En su centro, el vacío no es ausencia, es origen: <strong>un corazón abstracto generado por pura geometría</strong>. Es la complejidad biológica traducida al lenguaje de la perfección suiza. Sin curvas innecesarias. Solo verdad estructural.
+                </p>
+            </div>
+            <span class="text-xs font-mono opacity-40 hidden md:block text-right">VISUAL ASSETS GROUP<br>OFFICIAL VARIANTS</span>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-0 border border-gray-200 mb-16">
+            <!-- Versión Positiva -->
+            <div class="bg-white p-8 md:p-12 flex flex-col items-center justify-center h-80 relative group overflow-hidden border-b md:border-b-0 md:border-r border-gray-100">
+                <div class="absolute inset-0 bg-gray-50 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                <img src="https://i.postimg.cc/x8WMDLtB/Recurso-19HYP.png" alt="Logotipo Negro" class="w-full max-w-[200px] relative z-10">
+                <span class="mt-8 text-[10px] font-mono text-gray-400 absolute bottom-6 tracking-widest">PRIMARY POSITIVE</span>
+            </div>
+            <!-- Versión Negativa -->
+            <div class="bg-carbon p-8 md:p-12 flex flex-col items-center justify-center h-80 relative border-b md:border-b-0 md:border-r border-gray-600">
+                <img src="https://i.postimg.cc/x8WMDLtB/Recurso-19HYP.png" alt="Logotipo Blanco" class="w-full max-w-[200px] invert">
+                <span class="mt-8 text-[10px] font-mono text-gray-500 absolute bottom-6 tracking-widest">PRIMARY NEGATIVE</span>
+            </div>
+            <!-- Versión Accent -->
+            <div class="bg-orange p-8 md:p-12 flex flex-col items-center justify-center h-80 relative shadow-inner">
+                <img src="https://i.postimg.cc/x8WMDLtB/Recurso-19HYP.png" alt="Logotipo Blanco sobre Naranja" class="w-full max-w-[200px] invert drop-shadow-sm">
+                <span class="mt-8 text-[10px] font-mono text-white/60 absolute bottom-6 tracking-widest">HIGH VOLTAGE / ACCENT</span>
+            </div>
+        </div>
+
+        <!-- SUB-SECCIÓN: ESCALABILIDAD -->
+        <div class="mb-16">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12">
+                <div class="max-w-xl">
+                    <h3 class="text-3xl font-bold brand-font mb-4">Escalabilidad Inteligente</h3>
+                    <p class="text-lg opacity-70 leading-relaxed">
+                        La marca no se "achica", se <strong>simplifica</strong>. 
+                        Hemos diseñado un sistema de reducción que garantiza la legibilidad perfecta eliminando elementos a medida que el espacio disminuye. 
+                        Desde una valla publicitaria hasta un favicon de 16 píxeles.
+                    </p>
+                </div>
+                <span class="text-[10px] font-mono uppercase tracking-widest bg-carbon text-white px-3 py-1 mt-4 md:mt-0">
+                    System Logic (Lógica)
+                </span>
+            </div>
+
+            <div class="bg-gray-50 border border-gray-200 p-8 md:p-16 rounded-sm">
+                
+                <!-- Grilla de Reducción -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-8 items-end justify-items-center text-center">
+                    
+                    <!-- Nivel 1: Vertical (100% Scale) -->
+                    <div class="w-full border-b md:border-b-0 md:border-r border-gray-200 pb-12 md:pb-0 md:pr-8 flex flex-col items-center">
+                        <div class="h-40 flex items-center justify-center w-full">
+                            <!-- Logo Vertical Oscuro -->
+                            <img src="https://i.postimg.cc/Z5g3QnC5/Recurso-19HYP.png" alt="Nivel 1: Logo Vertical Completo" class="h-32 object-contain">
+                        </div>
+                        <div class="mt-8 w-full">
+                            <span class="text-xs font-bold uppercase tracking-widest text-orange block mb-1">100% Escala</span>
+                            <h4 class="font-bold brand-font text-xl">Vertical Stack</h4>
+                            <p class="text-xs opacity-60 mt-2">Uso: Packaging, Portadas, Vallas.</p>
+                        </div>
+                    </div>
+
+                    <!-- Nivel 2: Horizontal (50% Scale) -->
+                    <div class="w-full border-b md:border-b-0 md:border-r border-gray-200 pb-12 md:pb-0 md:pr-8 flex flex-col items-center">
+                        <div class="h-40 flex items-center justify-center w-full">
+                            <!-- Logo Horizontal Oscuro (Estándar) - IMAGEN ACTUALIZADA -->
+                            <img src="https://i.postimg.cc/02PCGzJh/Recurso-37HYP.png" alt="Nivel 2: Logotipo Horizontal" class="w-48 object-contain">
+                        </div>
+                        <div class="mt-8 w-full">
+                            <span class="text-xs font-bold uppercase tracking-widest text-orange block mb-1">50% Escala</span>
+                            <h4 class="font-bold brand-font text-xl">Horizontal Lockup</h4>
+                            <p class="text-xs opacity-60 mt-2">Uso: Etiquetas, Web Header, Papelería.</p>
+                        </div>
+                    </div>
+
+                    <!-- Nivel 3: Isotype (Icon) -->
+                    <div class="w-full flex flex-col items-center">
+                        <div class="h-40 flex items-center justify-center w-full">
+                            <!-- Solo el Isotipo Oscuro - IMAGEN ACTUALIZADA SIN FILTROS -->
+                            <img src="https://i.postimg.cc/NMbjWCpB/Recurso-38HYP.png" alt="Nivel 3: Isotipo" class="h-20 w-20 object-contain">
+                        </div>
+                        <div class="mt-8 w-full">
+                            <span class="text-xs font-bold uppercase tracking-widest text-orange block mb-1">Reducción Máxima</span>
+                            <h4 class="font-bold brand-font text-xl">Símbolo Puro</h4>
+                            <p class="text-xs opacity-60 mt-2">Uso: Redes Sociales, Favicon, Botones.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- SUB-SECCIÓN: ÁREAS DE RESPETO -->
+        <div class="border-t border-gray-200 pt-12">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-8">
+                <div>
+                    <h3 class="text-2xl font-bold brand-font">Protocolos de Seguridad</h3>
+                    <p class="text-sm opacity-60 mt-1">Define el espacio vital alrededor de la marca para garantizar su legibilidad.</p>
+                </div>
+                <span class="text-[10px] font-mono uppercase tracking-widest bg-gray-100 px-2 py-1 mt-4 md:mt-0 text-gray-500">
+                    Safe Zone Definition (Zona Segura)
+                </span>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="group">
+                    <div class="bg-white border border-gray-200 p-8 aspect-square flex items-center justify-center relative overflow-hidden rounded-sm transition-shadow duration-300 hover:shadow-lg">
+                        <div class="absolute top-2 left-2 text-[10px] font-mono text-gray-300">FIG 3.1</div>
+                        <img src="https://i.postimg.cc/3xnqk4MX/Recurso-28HYP.png" alt="Área de Respeto Vertical" class="w-full h-full object-contain mix-blend-multiply opacity-90 group-hover:opacity-100 transition-opacity group-hover:scale-105 duration-500">
+                    </div>
+                    <div class="mt-3 flex justify-between items-baseline border-b border-gray-100 pb-2">
+                        <h4 class="text-xs font-bold uppercase brand-font">Vertical Lockup</h4>
+                        <span class="text-[10px] font-mono text-orange">1X SCALE</span>
+                    </div>
+                </div>
+                <div class="group">
+                    <div class="bg-white border border-gray-200 p-8 aspect-square flex items-center justify-center relative overflow-hidden rounded-sm transition-shadow duration-300 hover:shadow-lg">
+                        <div class="absolute top-2 left-2 text-[10px] font-mono text-gray-300">FIG 3.2</div>
+                        <img src="https://i.postimg.cc/7ZmR5Gv1/Recurso-29HYP.png" alt="Área de Respeto Horizontal" class="w-full h-full object-contain mix-blend-multiply opacity-90 group-hover:opacity-100 transition-opacity group-hover:scale-105 duration-500">
+                    </div>
+                    <div class="mt-3 flex justify-between items-baseline border-b border-gray-100 pb-2">
+                        <h4 class="text-xs font-bold uppercase brand-font">Horizontal Lockup</h4>
+                        <span class="text-[10px] font-mono text-orange">1X SCALE</span>
+                    </div>
+                </div>
+                <div class="group">
+                    <div class="bg-white border border-gray-200 p-8 aspect-square flex items-center justify-center relative overflow-hidden rounded-sm transition-shadow duration-300 hover:shadow-lg">
+                        <div class="absolute top-2 left-2 text-[10px] font-mono text-gray-300">FIG 3.3</div>
+                        <img src="https://i.postimg.cc/kgfH26rF/Recurso-30HYP.png" alt="Área de Respeto Isotipo" class="w-full h-full object-contain mix-blend-multiply opacity-90 group-hover:opacity-100 transition-opacity group-hover:scale-105 duration-500">
+                    </div>
+                    <div class="mt-3 flex justify-between items-baseline border-b border-gray-100 pb-2">
+                        <h4 class="text-xs font-bold uppercase brand-font">Symbol Isolation</h4>
+                        <span class="text-[10px] font-mono text-orange">0.5X SCALE</span>
+                    </div>
+                </div>
+            </div>
+            <p class="mt-6 text-[10px] md:text-xs font-mono opacity-50 max-w-3xl">
+                // NOTA TÉCNICA: El área de protección (indicada en gris) se define proporcionalmente a la altura del elemento constructivo "L". Ningún elemento gráfico ajeno a la marca debe invadir este perímetro.
+            </p>
+        </div>
+    </section>
+
+    <!-- 5. SISTEMA DE COLOR -->
+    <section class="bg-carbon text-white py-24">
+        <div class="max-w-[1400px] mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-16">
+                <div class="md:col-span-4 border-r border-white/10 pr-8">
+                    <span class="text-xs font-mono uppercase tracking-widest text-orange mb-2 block">04. Color (Paleta)</span>
+                    <h2 class="text-5xl font-bold brand-font mb-6 tracking-tight">Tríada<br>Atemporal</h2>
+                    <p class="opacity-70 text-sm leading-relaxed mb-8">
+                        Un sistema diseñado para eliminar el "ruido visual". 
+                        El 80% de la marca vive en el espectro monocromático (Ostra/Carbón), reservando el color solo para puntos de tensión y vitalidad.
+                    </p>
+                    <div class="flex items-center gap-4 text-xs font-mono opacity-50">
+                        <div>PRINT SAFE</div>
+                        <div>///</div>
+                        <div>WEB SAFE</div>
+                    </div>
+                </div>
+                
+                <div class="md:col-span-8 grid grid-cols-1 sm:grid-cols-3 gap-8">
+                    <div class="group cursor-pointer">
+                        <div class="h-48 w-full bg-oyster rounded-sm border border-white/10 mb-4 transition-transform group-hover:-translate-y-2 duration-300"></div>
+                        <h4 class="font-bold brand-font text-2xl mb-1">Oyster Shell</h4>
+                        <p class="font-mono text-xs text-orange mb-2">HEX: #F0F0EE</p>
+                        <p class="text-xs opacity-60 leading-relaxed">El lienzo orgánico. Evoca pureza y suavidad sin la esterilidad del blanco clínico.</p>
+                    </div>
+                    <div class="group cursor-pointer">
+                        <div class="h-48 w-full bg-[#1C1C1E] rounded-sm border border-white/20 mb-4 transition-transform group-hover:-translate-y-2 duration-300"></div>
+                        <h4 class="font-bold brand-font text-2xl mb-1">Swiss Carbon</h4>
+                        <p class="font-mono text-xs text-orange mb-2">HEX: #1C1C1E</p>
+                        <p class="text-xs opacity-60 leading-relaxed">La estructura técnica. Aporta peso y contraste editorial. Nunca negro puro.</p>
+                    </div>
+                    <div class="group cursor-pointer">
+                        <div class="h-48 w-full bg-orange rounded-sm mb-4 transition-transform group-hover:-translate-y-2 duration-300 shadow-[0_0_30px_rgba(255,69,0,0.3)]"></div>
+                        <h4 class="font-bold brand-font text-2xl mb-1">Kinetic Orange</h4>
+                        <p class="font-mono text-xs text-orange mb-2">HEX: #FF4500</p>
+                        <p class="text-xs opacity-60 leading-relaxed">El pulso vital. Usado solo en detalles de alta visibilidad y costuras.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. TIPOGRAFÍA -->
+    <section class="p-6 md:p-12 max-w-[1400px] mx-auto my-12 border-b border-gray-300 pb-24">
+        <span class="text-xs font-mono uppercase tracking-widest text-orange mb-8 block">05. Tipografía (Fuentes)</span>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+            <div class="bg-gray-50 p-8 md:p-12 rounded-sm border border-gray-100">
+                <div class="flex justify-between items-start mb-12">
+                     <h3 class="text-xs font-bold uppercase opacity-50 tracking-widest">Display / Hero</h3>
+                     <span class="text-xs font-mono text-orange">WEIGHT: BLACK (900)</span>
+                </div>
+                <div class="font-black text-8xl md:text-[10rem] brand-font tracking-tighter leading-none mb-8 text-carbon">
+                    Aa<span class="text-orange">.</span>
+                </div>
+                <p class="text-4xl font-bold brand-font mb-4">Archivo</p>
+                <p class="text-sm opacity-70 leading-relaxed max-w-sm">
+                    Una sans-serif grotesca moderna diseñada para pantallas y alto impacto. 
+                    Usada en titulares y campañas.
+                </p>
+            </div>
+            <div class="pl-0 md:pl-12">
+                <div class="flex justify-between items-start mb-8 border-b border-gray-200 pb-2">
+                     <h3 class="text-xs font-bold uppercase opacity-50 tracking-widest">Body / Functional</h3>
+                     <span class="text-xs font-mono text-orange">WEIGHT: REGULAR (400)</span>
+                </div>
+                <div class="space-y-6">
+                    <div class="font-normal text-6xl md:text-8xl font-sans leading-none">
+                        Aa Bb Cc
+                    </div>
+                    <p class="text-3xl font-bold mb-2">Inter</p>
+                    <div class="mt-8 bg-carbon text-white p-6 rounded-sm text-xs font-mono relative overflow-hidden">
+                        <div class="absolute top-0 right-0 p-2 opacity-20 text-4xl">?</div>
+                        <span class="block mb-2 text-orange">// TYPE SPECIMEN</span>
+                        <p class="mb-2">PRODUCT: PERFORMANCE TEE V.01</p>
+                        <p class="mb-4">MATERIAL: 100% ORGANIC COTTON</p>
+                        <p class="opacity-60">
+                            Diseñado para la máxima legibilidad en interfaces y etiquetas físicas. 
+                            La neutralidad suiza permite que el producto hable.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. MOOD BOARD EDITORIAL (FINAL) -->
+    <section id="product" class="max-w-[1400px] mx-auto px-6 mb-24">
+        <div class="flex justify-between items-end mb-12">
+            <div>
+                <span class="text-xs font-mono uppercase tracking-widest text-orange block mb-2">06. Mood Board & Producto</span>
+                <h2 class="text-5xl font-bold brand-font tracking-tight">Narrativa Visual</h2>
+            </div>
+            <div class="hidden md:block text-right">
+                <p class="text-xs font-mono uppercase tracking-widest mb-1">Market Context: Venezuela</p>
+                <p class="text-3xl font-bold brand-font text-orange">Tropical / Summer</p>
+            </div>
+        </div>
+
+        <!-- Masonry Grid Layout -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-4 auto-rows-[300px]">
+            
+            <!-- Hero Image: Kid Model -->
+            <div class="md:col-span-8 md:row-span-2 relative overflow-hidden group rounded-sm bg-gray-200 editorial-img-container">
+                <img src="https://i.postimg.cc/HLgs5V0K/Gemini-Generated-Image-mfi9y4mfi9y4mfi9.png" alt="Niño Ropa Verano Tropical" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-80"></div>
+                <div class="absolute bottom-8 left-8 text-white max-w-lg">
+                    <span class="bg-orange text-white text-[10px] font-bold px-3 py-1 uppercase tracking-widest mb-4 inline-block">Fase 1: Tropical Kids</span>
+                    <h3 class="text-4xl md:text-5xl brand-font font-bold leading-none mb-4">Frescura<br>Absoluta</h3>
+                    <p class="text-sm opacity-90 leading-relaxed border-l-2 border-orange pl-4">
+                        Diseñado para el calor. Textiles ultraligeros que permiten la evaporación rápida. 
+                        El estilo no se derrite bajo el sol.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Product Detail: Breathable Fabric -->
+            <div class="md:col-span-4 md:row-span-1 relative overflow-hidden group rounded-sm bg-gray-100 editorial-img-container">
+                <img src="https://i.postimg.cc/br2K3RpL/Gemini-Generated-Image-dvrzbwdvrzbwdvrz.png" alt="Textura Algodón Respirable" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                <div class="absolute top-4 right-4 bg-white/90 backdrop-blur px-3 py-1 text-xs font-mono font-bold tracking-wider">
+                    AERO-COTTON™
+                </div>
+                <div class="absolute bottom-4 left-4 text-white">
+                    <p class="font-bold text-lg">Tejido Respirable</p>
+                </div>
+            </div>
+
+            <!-- Concept: Sport Heat Training -->
+            <div class="md:col-span-4 md:row-span-1 relative overflow-hidden group rounded-sm bg-carbon editorial-img-container">
+                <img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e?q=80&w=1000&auto=format&fit=crop" alt="Training in Heat Close-up" class="w-full h-full object-cover opacity-90 group-hover:opacity-100 transition-all duration-700 contrast-125">
+                <div class="absolute bottom-4 left-4 text-white z-10">
+                     <span class="text-xs font-mono uppercase tracking-widest text-orange block mb-1">Fase 2: Heat Res</span>
+                     <span class="font-bold text-2xl brand-font">Rendimiento Térmico</span>
+                </div>
+            </div>
+
+            <!-- Ropa Producto: Summer Essentials (MODIFICADO: DOBLE IMAGEN VERTICAL - HEIGHT FIX) -->
+            <!-- Se forzó row-span-2 en móvil para dar 600px de altura y evitar solapamiento -->
+            <div class="row-span-2 md:col-span-4 md:row-span-2 relative overflow-hidden group rounded-sm bg-white border border-gray-100">
+                <!-- Contenedor Flex para apilar las dos imágenes -->
+                <div class="flex flex-col h-full w-full">
+                    
+                    <!-- Imagen 1: Bebé en cama (Mitad Superior) -->
+                    <div class="h-1/2 w-full overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1522771930-78848d9293e8?q=80&w=1000&auto=format&fit=crop" alt="Summer Kid Essential Tee" class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105">
+                    </div>
+
+                    <!-- Imagen 2: Nueva Foto Detalle (Mitad Inferior) -->
+                    <div class="h-1/2 w-full overflow-hidden relative">
+                        <img src="https://i.postimg.cc/DZ2xv5K0/Whats-App-Image-2026-01-07-at-4-06-56-PM.jpg" alt="Detalle Bodysuit Latido" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                    </div>
+
+                </div>
+
+                <!-- Overlays (Mantenidos sobre las imágenes) -->
+                <div class="absolute top-4 left-4">
+                    <span class="text-[10px] font-bold uppercase tracking-widest bg-orange text-white px-2 py-1 shadow-sm">Summer Kit</span>
+                </div>
+                
+                <!-- Info del Producto (Fondo semi-transparente para legibilidad sobre la nueva foto) -->
+                <div class="absolute bottom-0 left-0 w-full p-6 bg-white/90 backdrop-blur-sm border-t border-gray-100 flex justify-between items-end">
+                    <div>
+                        <p class="font-bold text-lg brand-font">Essential Bodysuit</p>
+                        <p class="text-xs text-gray-500 font-mono">CLIMATE: TROPICAL</p>
+                    </div>
+                    <div class="text-orange font-bold text-lg">→</div>
+                </div>
+            </div>
+
+            <!-- Lifestyle: Caribe Ready -->
+            <div class="md:col-span-4 md:row-span-2 relative overflow-hidden group rounded-sm bg-gray-200 editorial-img-container">
+                <img src="https://i.postimg.cc/pVZGM71j/Gemini-Generated-Image-amhh1xamhh1xamhh.png" alt="Estilo de vida niño playa" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                <div class="absolute bottom-6 left-6 text-white">
+                    <h3 class="text-2xl font-bold brand-font">Caribe Ready</h3>
+                    <p class="text-xs opacity-80 mt-1">Estilo urbano para clima costero.</p>
+                </div>
+            </div>
+
+            <!-- Call to Action / Launch -->
+            <div class="md:col-span-4 md:row-span-1 bg-carbon flex flex-col justify-center items-center text-white p-8 text-center rounded-sm relative overflow-hidden group">
+                <img src="https://images.unsplash.com/photo-1550989460-0adf9ea622e2?q=80&w=1000&auto=format&fit=crop" alt="Tropical Dark Texture" class="absolute inset-0 w-full h-full object-cover opacity-30 grayscale group-hover:grayscale-0 transition-all duration-700">
+                <div class="absolute inset-0 bg-orange/40 translate-y-full group-hover:translate-y-0 transition-transform duration-300 z-10"></div>
+                <h3 class="brand-font text-4xl md:text-5xl font-black uppercase leading-none mb-2 relative z-20 drop-shadow-lg">VZL<br>Launch</h3>
+                <p class="text-xs font-mono opacity-90 mt-2 relative z-20 border-b border-white pb-1 drop-shadow-md">TROPICAL COLLECTION 2026</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. ECOSISTEMA DIGITAL (SOCIAL COMMERCE) -->
+    <section class="bg-gray-50 py-24 border-t border-gray-200">
+        <div class="max-w-[1400px] mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+                <div>
+                    <span class="text-xs font-mono uppercase tracking-widest text-orange mb-4 block">07. Digital Ecosystem (Ecosistema Digital)</span>
+                    <h2 class="text-5xl font-bold brand-font mb-6 tracking-tight">Social Commerce<br>& Web Store</h2>
+                    <p class="text-lg opacity-70 leading-relaxed mb-8">
+                        No necesitamos que descarguen una app. Vamos a donde ya está su atención: <strong>Instagram</strong>.
+                        <br><br>
+                        Nuestra estrategia fusiona un feed editorial de alto impacto (para el deseo) con una tienda web móvil ultra-optimizada (para la transacción). Sin fricción, sin descargas, directo al checkout.
+                    </p>
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="border-l-2 border-orange pl-4">
+                            <h4 class="font-bold text-sm uppercase mb-1">Instagram First</h4>
+                            <p class="text-xs opacity-60">El feed como catálogo vivo.</p>
+                        </div>
+                        <div class="border-l-2 border-black pl-4">
+                            <h4 class="font-bold text-sm uppercase mb-1">Web Speed</h4>
+                            <p class="text-xs opacity-60">Tienda ligera y rápida.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Mockup Visual Instagram (IMAGEN REAL INTEGRADA) -->
+                <!-- Contenedor simplificado: Rectangular vertical, sin marco de teléfono grueso -->
+                <div class="relative bg-white shadow-2xl mx-auto md:mx-0 max-w-sm w-full overflow-hidden rounded-xl border border-gray-200">
+                    <img src="https://i.postimg.cc/3wM1KRxt/iphone1-latido.png" alt="Latido Instagram Interface" class="w-full h-auto object-cover block">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. EXPERIENCIA DE EMPAQUE -->
+    <section class="bg-white py-24">
+        <div class="max-w-[1400px] mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16">
+                 <div>
+                    <span class="text-xs font-mono uppercase tracking-widest text-orange mb-4 block">08. Unboxing (Experiencia)</span>
+                    <h2 class="text-5xl font-bold brand-font tracking-tight">Experiencia Táctil</h2>
+                </div>
+                <div class="max-w-md text-right opacity-60 text-sm hidden md:block">
+                    El primer contacto físico con la marca. <br>Sostenibilidad premium y protección técnica.
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <!-- Packaging 1: Kids (Caja - IMAGEN OFICIAL INTEGRADA) -->
+                <div class="relative aspect-square bg-oyster group overflow-hidden">
+                    <img src="https://i.postimg.cc/tg2805Ry/caja2-latido-(1).png" alt="Caja Premium Minimalista Latido" class="w-full h-full object-cover mix-blend-multiply opacity-90 transition-transform duration-700 group-hover:scale-105">
+                    <div class="absolute top-8 left-8">
+                        <span class="bg-carbon text-white text-[10px] font-bold px-3 py-1 uppercase tracking-widest mb-2 inline-block">Fase 1 Packaging</span>
+                        <h3 class="text-2xl font-bold brand-font">La Caja "Tesoro"</h3>
+                        <p class="text-xs opacity-60 mt-2 max-w-xs">Cartón rígido reciclado. Logo en relieve ciego (sin tinta). Cinta de seguridad naranja.</p>
+                    </div>
+                </div>
+
+                <!-- Packaging 2: Sport (Bolsa Tech - IMAGEN OFICIAL INTEGRADA) -->
+                <div class="relative aspect-square bg-gray-100 group overflow-hidden">
+                    <img src="https://i.postimg.cc/Zq8YSrk3/bolsa-latido-(1).png" alt="Bolsa Técnica Envío" class="w-full h-full object-cover mix-blend-multiply opacity-90 grayscale transition-transform duration-700 group-hover:scale-105">
+                    <div class="absolute top-8 left-8">
+                        <span class="bg-orange text-white text-[10px] font-bold px-3 py-1 uppercase tracking-widest mb-2 inline-block">Fase 2 Packaging</span>
+                        <h3 class="text-2xl font-bold brand-font">Bolsa Técnica</h3>
+                        <p class="text-xs opacity-60 mt-2 max-w-xs">Tejido técnico reciclado de alta resistencia. Tipografía impresa. Reutilizable y sostenible.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. SOCIAL MEDIA KIT (ICONOGRAFÍA Y HIGHLIGHTS) -->
+    <section class="bg-carbon text-white py-24 border-t border-gray-800">
+        <div class="max-w-[1400px] mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16">
+                 <div>
+                    <span class="text-xs font-mono uppercase tracking-widest text-orange mb-4 block">09. Social Interface (Interfaz Social)</span>
+                    <h2 class="text-5xl font-bold brand-font tracking-tight">Iconografía del<br>Sistema</h2>
+                </div>
+                <div class="max-w-md text-right opacity-60 text-sm hidden md:block">
+                    Regla de Construcción: <br>Solo ángulos de 45° y 90°. Grosor de línea constante.
+                </div>
+            </div>
+
+            <!-- Visualización de Highlights de Instagram -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-16">
+                
+                <!-- Highlight 1: SYSTEM -->
+                <div class="flex flex-col items-center group cursor-pointer">
+                    <div class="w-20 h-20 md:w-24 md:h-24 rounded-full border border-gray-700 flex items-center justify-center mb-4 group-hover:border-orange transition-colors bg-black relative overflow-hidden">
+                        <!-- Icono SYSTEM (Capas/Layers) -->
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="text-white group-hover:text-orange transition-colors">
+                            <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter"/>
+                            <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter"/>
+                            <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter"/>
+                        </svg>
+                    </div>
+                    <span class="font-bold brand-font tracking-widest text-xs uppercase">SYSTEM</span>
+                    <span class="text-[10px] font-mono opacity-40 mt-1">Colecciones</span>
+                </div>
+
+                <!-- Highlight 2: PULSE -->
+                <div class="flex flex-col items-center group cursor-pointer">
+                    <div class="w-20 h-20 md:w-24 md:h-24 rounded-full border border-gray-700 flex items-center justify-center mb-4 group-hover:border-orange transition-colors bg-black">
+                        <!-- Icono PULSE (Ritmo Geométrico) -->
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="text-white group-hover:text-orange transition-colors">
+                            <path d="M2 12H5.5L8 4L13 20L17 12H22" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter"/>
+                        </svg>
+                    </div>
+                    <span class="font-bold brand-font tracking-widest text-xs uppercase">PULSE</span>
+                    <span class="text-[10px] font-mono opacity-40 mt-1">Testimonios</span>
+                </div>
+
+                <!-- Highlight 3: DNA -->
+                <div class="flex flex-col items-center group cursor-pointer">
+                    <div class="w-20 h-20 md:w-24 md:h-24 rounded-full border border-gray-700 flex items-center justify-center mb-4 group-hover:border-orange transition-colors bg-black">
+                        <!-- Icono DNA (Estructura/Grid) -->
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="text-white group-hover:text-orange transition-colors">
+                            <rect x="3" y="3" width="7" height="7" stroke="currentColor" stroke-width="1.5"/>
+                            <rect x="14" y="3" width="7" height="7" stroke="currentColor" stroke-width="1.5"/>
+                            <rect x="14" y="14" width="7" height="7" stroke="currentColor" stroke-width="1.5"/>
+                            <rect x="3" y="14" width="7" height="7" stroke="currentColor" stroke-width="1.5"/>
+                        </svg>
+                    </div>
+                    <span class="font-bold brand-font tracking-widest text-xs uppercase">DNA</span>
+                    <span class="text-[10px] font-mono opacity-40 mt-1">Marca / Tech</span>
+                </div>
+
+                <!-- Highlight 4: GUIDE -->
+                <div class="flex flex-col items-center group cursor-pointer">
+                    <div class="w-20 h-20 md:w-24 md:h-24 rounded-full border border-gray-700 flex items-center justify-center mb-4 group-hover:border-orange transition-colors bg-black">
+                        <!-- Icono GUIDE (Flecha Norte 45 grados) -->
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="text-white group-hover:text-orange transition-colors">
+                            <path d="M12 2L12 22" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+                            <path d="M2 12L12 2L22 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter"/>
+                        </svg>
+                    </div>
+                    <span class="font-bold brand-font tracking-widest text-xs uppercase">GUIDE</span>
+                    <span class="text-[10px] font-mono opacity-40 mt-1">Info / Envíos</span>
+                </div>
+
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 flex justify-between items-center text-xs opacity-50 font-mono">
+                <p>// STYLE: LINE ART MONOLINE</p>
+                <p>// STROKE: 1.5PX</p>
+                <p>// CORNERS: SHARP (NO ROUNDING)</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 11. PERFILES DE CONSUMIDOR (TARGET PERSONAS) - ACTUALIZADO: MÁS HUMANO -->
+    <section class="bg-oyster py-24 border-t border-gray-200">
+        <div class="max-w-[1400px] mx-auto px-6">
+            <div class="mb-16 text-center md:text-left">
+                <span class="text-xs font-mono uppercase tracking-widest text-orange mb-4 block">10. Target Market (Mercado Objetivo)</span>
+                <h2 class="text-5xl font-bold brand-font tracking-tight mb-4">Amor &<br>Evolución</h2>
+                <p class="text-lg opacity-70 max-w-2xl leading-relaxed">
+                    Nuestra tecnología está oculta, lo que se ve es la emoción. 
+                    Conectamos con el instinto de protección de una madre y con la aspiración de superación de un atleta.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                
+                <!-- Persona 1: Kids (Más emocional + Racionalidad de etiqueta) -->
+                <div class="bg-white p-8 md:p-12 border border-gray-200 card-shadow relative group hover:border-orange transition-colors">
+                    <div class="absolute top-0 right-0 bg-carbon text-white text-[10px] font-bold px-3 py-1 uppercase tracking-widest">Fase 1 Target</div>
+                    
+                    <h3 class="text-2xl font-bold brand-font mb-2">La Mamá Detallista</h3>
+                    <p class="font-mono text-xs text-orange mb-6">// THE LOVING CURATOR</p>
+                    
+                    <div class="space-y-4 text-sm opacity-80 leading-relaxed mb-8">
+                        <p>Se mueve por el impulso del <em>"¡Awww, qué bello!"</em>. Quiere que su hijo destaque y se vea adorable, pero su lado racional no negocia: <strong>revisa la etiqueta para ver los materiales</strong>. Compra con el corazón, repite por la calidad.</p>
+                        <ul class="list-disc list-inside text-xs font-bold space-y-1">
+                            <li>Busca: Estilo que enamora y fibras naturales.</li>
+                            <li>Rechaza: Ropa áspera o diseños anticuados.</li>
+                            <li>Deseo: "Que se vea hermoso y esté cómodo".</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="border-t border-gray-100 pt-4 flex gap-2">
+                        <span class="px-2 py-1 bg-gray-100 text-[10px] font-mono uppercase text-gray-500">Cute Factor</span>
+                        <span class="px-2 py-1 bg-gray-100 text-[10px] font-mono uppercase text-gray-500">Soft Touch</span>
+                        <span class="px-2 py-1 bg-gray-100 text-[10px] font-mono uppercase text-gray-500">Durable</span>
+                    </div>
+                </div>
+
+                <!-- Persona 2: Sport (Más inclusivo + Preferencias técnicas) -->
+                <div class="bg-carbon text-white p-8 md:p-12 border border-gray-800 card-shadow relative group hover:border-orange transition-colors">
+                    <div class="absolute top-0 right-0 bg-white text-black text-[10px] font-bold px-3 py-1 uppercase tracking-widest">Fase 2 Target</div>
+                    
+                    <h3 class="text-2xl font-bold brand-font mb-2">El Atleta en Ascenso</h3>
+                    <p class="font-mono text-xs text-orange mb-6">// THE ASPIRING PRO</p>
+                    
+                    <div class="space-y-4 text-sm opacity-80 leading-relaxed mb-8">
+                        <p>Desde el experto hasta el que pisa el box por primera vez. Usa la ropa como una armadura de confianza. <strong>Rechaza marcas y logos gigantes, prefiere la termorregulación</strong> y la libertad de movimiento.</p>
+                        <ul class="list-disc list-inside text-xs font-bold space-y-1">
+                            <li>Busca: Verse profesional (Fit que favorece).</li>
+                            <li>Rechaza: Sentirse disfrazado o incómodo.</li>
+                            <li>Deseo: "Lucir bien sin esforzarme demasiado".</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="border-t border-gray-700 pt-4 flex gap-2">
+                        <span class="px-2 py-1 bg-gray-800 text-[10px] font-mono uppercase text-gray-400">Confidence</span>
+                        <span class="px-2 py-1 bg-gray-800 text-[10px] font-mono uppercase text-gray-400">Fit</span>
+                        <span class="px-2 py-1 bg-gray-800 text-[10px] font-mono uppercase text-gray-400">Style</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 12: THE OPPORTUNITY (INVESTMENT ASK) -->
+    <section id="business" class="bg-carbon text-white py-24 border-t border-gray-800">
+        <div class="max-w-[1400px] mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Text / Ask -->
+                <div class="lg:col-span-5">
+                    <span class="text-xs font-mono uppercase tracking-widest text-orange mb-4 block">11. The Ask (La Propuesta)</span>
+                    <!-- CAMBIO: Título más serio y estratégico -->
+                    <h2 class="text-5xl font-bold brand-font mb-4 tracking-tight">Alianza<br>Estratégica</h2>
+                    <p class="text-lg opacity-60 mb-8">Capital Semilla para Tracción de Mercado</p>
+                    
+                    <div class="space-y-6">
+                        <div class="border-l-4 border-orange pl-6">
+                            <p class="text-xs font-mono uppercase tracking-widest opacity-50 mb-1">Total Investment Ticket</p>
+                            <p class="text-6xl font-black brand-font text-white">$15,000 <span class="text-sm font-light opacity-50">USD</span></p>
+                        </div>
+                        <div class="flex gap-12">
+                            <div>
+                                <p class="text-xs font-mono uppercase tracking-widest opacity-50 mb-1">Equity Offer</p>
+                                <p class="text-3xl font-bold brand-font text-orange">30%</p>
+                            </div>
+                            <div>
+                                <p class="text-xs font-mono uppercase tracking-widest opacity-50 mb-1">Valuation (Post-Money)</p>
+                                <p class="text-3xl font-bold brand-font text-white">$50k</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <p class="mt-8 text-sm opacity-60 leading-relaxed max-w-md">
+                        Buscamos un socio inteligente, no solo capital. Alguien que entienda que estamos construyendo un activo de marca a largo plazo, no una operación de comercio rápido. Financiamos inventario de alta rotación y posicionamiento.
+                    </p>
+                </div>
+
+                <!-- Visual / Allocation -->
+                <div class="lg:col-span-7 bg-gray-900 p-8 rounded-sm border border-gray-800">
+                    <h3 class="text-xl font-bold brand-font mb-6">Uso de Fondos (Allocation)</h3>
+                    
+                    <!-- Chart Items -->
+                    <div class="space-y-6">
+                        <!-- Item 1 -->
+                        <div>
+                            <div class="flex justify-between text-xs font-mono uppercase mb-2">
+                                <span>Producto & Logística (El Activo)</span>
+                                <span class="text-orange">54% ($8,100)</span>
+                            </div>
+                            <div class="h-2 bg-gray-800 rounded-full overflow-hidden">
+                                <div class="h-full bg-orange w-[54%]"></div>
+                            </div>
+                            <p class="text-[10px] opacity-40 mt-1">Fabricación de stock inicial, Control de Calidad y logística internacional. El dinero está en la tela.</p>
+                        </div>
+                        
+                        <!-- Item 2 -->
+                        <div>
+                            <div class="flex justify-between text-xs font-mono uppercase mb-2">
+                                <span>Marketing & Lanzamiento</span>
+                                <span>20% ($3,000)</span>
+                            </div>
+                            <div class="h-2 bg-gray-800 rounded-full overflow-hidden">
+                                <div class="h-full bg-gray-500 w-[20%]"></div>
+                            </div>
+                            <p class="text-[10px] opacity-40 mt-1">Generación de deseo. Pauta digital y seeding estratégico.</p>
+                        </div>
+
+                        <!-- Item 3 -->
+                        <div>
+                            <div class="flex justify-between text-xs font-mono uppercase mb-2">
+                                <span>Plataforma E-commerce</span>
+                                <span>10% ($1,500)</span>
+                            </div>
+                            <div class="h-2 bg-gray-800 rounded-full overflow-hidden">
+                                <div class="h-full bg-gray-600 w-[10%]"></div>
+                            </div>
+                        </div>
+
+                        <!-- Item 4 -->
+                        <div>
+                            <div class="flex justify-between text-xs font-mono uppercase mb-2">
+                                <span>Gestión Operativa</span>
+                                <span>10% ($1,500)</span>
+                            </div>
+                            <div class="h-2 bg-gray-800 rounded-full overflow-hidden">
+                                <div class="h-full bg-gray-600 w-[10%]"></div>
+                            </div>
+                        </div>
+
+                        <!-- Item 5 -->
+                        <div>
+                            <div class="flex justify-between text-xs font-mono uppercase mb-2">
+                                <span>Legal & Admin</span>
+                                <span>6% ($900)</span>
+                            </div>
+                            <div class="h-2 bg-gray-800 rounded-full overflow-hidden">
+                                <div class="h-full bg-gray-700 w-[6%]"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 13: UNIT ECONOMICS (PROFITABILITY) -->
+    <section class="bg-oyster py-24">
+        <div class="max-w-[1400px] mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16">
+                 <div>
+                    <span class="text-xs font-mono uppercase tracking-widest text-orange mb-4 block">12. Unit Economics (Economía Unitaria)</span>
+                    <h2 class="text-5xl font-bold brand-font tracking-tight">Estructura de<br>Rentabilidad</h2>
+                </div>
+                <div class="text-right">
+                    <p class="text-sm font-mono opacity-60">TARGET GROSS MARGIN</p>
+                    <p class="text-6xl font-black brand-font text-carbon">68%+</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <!-- Product Card 1: Growth Entry (Bebé) -->
+                <div class="bg-white p-6 rounded-sm border border-gray-200 card-shadow">
+                    <div class="text-[10px] font-mono bg-gray-100 inline-block px-2 py-1 mb-4 text-gray-500">GROWTH / CORE</div>
+                    <!-- CAMBIO: Traducción añadida -->
+                    <h4 class="text-lg font-bold brand-font mb-2">Cloud Cotton Set</h4>
+                    <p class="text-[10px] font-mono opacity-50 uppercase mb-4">(Conjunto Nube)</p>
+                    <p class="text-xs opacity-60 mb-4 h-8">Conjunto 2 piezas adaptable. Escala con el crecimiento.</p>
+                    <div class="space-y-2 text-sm border-t border-gray-100 pt-4">
+                        <div class="flex justify-between">
+                            <span class="opacity-50">Landed Cost</span>
+                            <span class="font-bold">$6.50</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="opacity-50">PVP (Retail)</span>
+                            <span class="font-bold">$28.00</span>
+                        </div>
+                        <div class="flex justify-between text-orange pt-2 border-t border-dashed border-gray-200">
+                            <span class="font-bold">Margin</span>
+                            <span class="font-black">77%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 2: Growth Premium (Vestido Niña) -->
+                <div class="bg-white p-6 rounded-sm border border-gray-200 card-shadow border-t-4 border-t-orange">
+                    <div class="text-[10px] font-mono bg-carbon text-white inline-block px-2 py-1 mb-4">GROWTH / EMOTION</div>
+                    <!-- CAMBIO: Traducción añadida -->
+                    <h4 class="text-lg font-bold brand-font mb-2">Kinetic Bloom Dress</h4>
+                    <p class="text-[10px] font-mono opacity-50 uppercase mb-4">(Vestido Cinético)</p>
+                    <p class="text-xs opacity-60 mb-4 h-8">El "Factor Awww". Frescura absoluta y alto valor percibido.</p>
+                    <div class="space-y-2 text-sm border-t border-gray-100 pt-4">
+                        <div class="flex justify-between">
+                            <span class="opacity-50">Landed Cost</span>
+                            <span class="font-bold">$8.00</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="opacity-50">PVP (Retail)</span>
+                            <span class="font-bold">$42.00</span>
+                        </div>
+                        <div class="flex justify-between text-orange pt-2 border-t border-dashed border-gray-200">
+                            <span class="font-bold">Margin</span>
+                            <span class="font-black">81%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 3: Motion Tee (CAMISETA) -->
+                <div class="bg-white p-6 rounded-sm border border-gray-200 card-shadow">
+                    <div class="text-[10px] font-mono bg-gray-100 inline-block px-2 py-1 mb-4 text-gray-500">MOTION / TOP</div>
+                    <h4 class="text-lg font-bold brand-font mb-2">Iron-Sweat Tee</h4>
+                    <p class="text-[10px] font-mono opacity-50 uppercase mb-4">(Camiseta Resistencia)</p>
+                    <p class="text-xs opacity-60 mb-4 h-8">Híbrido WOD/Run. Resistencia al roce y ventilación máxima.</p>
+                    <div class="space-y-2 text-sm border-t border-gray-100 pt-4">
+                        <div class="flex justify-between">
+                            <span class="opacity-50">Landed Cost</span>
+                            <span class="font-bold">$6.20</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="opacity-50">PVP (Retail)</span>
+                            <span class="font-bold">$26.00</span>
+                        </div>
+                        <div class="flex justify-between text-orange pt-2 border-t border-dashed border-gray-200">
+                            <span class="font-bold">Margin</span>
+                            <span class="font-black">76%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 4: Motion Short (SHORT RESTAURADO & MEJORADO) -->
+                <div class="bg-white p-6 rounded-sm border border-gray-200 card-shadow">
+                    <div class="text-[10px] font-mono bg-carbon text-white inline-block px-2 py-1 mb-4">MOTION / BOTTOM</div>
+                    <h4 class="text-lg font-bold brand-font mb-2">Velocity Hybrid Short</h4>
+                    <p class="text-[10px] font-mono opacity-50 uppercase mb-4">(Short Técnico Tenis/Cross)</p>
+                    <p class="text-xs opacity-60 mb-4 h-8">Inspiración Tenis. Tejido resistente y elástico que acompaña el movimiento. Sin forro.</p>
+                    <div class="space-y-2 text-sm border-t border-gray-100 pt-4">
+                        <div class="flex justify-between">
+                            <span class="opacity-50">Landed Cost</span>
+                            <span class="font-bold">$7.50</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="opacity-50">PVP (Retail)</span>
+                            <span class="font-bold">$34.00</span>
+                        </div>
+                        <div class="flex justify-between text-orange pt-2 border-t border-dashed border-gray-200">
+                            <span class="font-bold">Margin</span>
+                            <span class="font-black">78%</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 14: STRATEGY & ROADMAP -->
+    <section class="bg-white py-24 border-t border-gray-200">
+        <div class="max-w-[1400px] mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                
+                <!-- Go To Market & Inventory Strategy -->
+                <div>
+                    <span class="text-xs font-mono uppercase tracking-widest text-orange mb-4 block">13. Go-to-Market (Estrategia de Mercado)</span>
+                    
+                    <div class="mb-12">
+                        <h3 class="text-3xl font-bold brand-font mb-4">Focused Variety <span class="text-lg font-light opacity-50 block mt-1">(Variedad Enfocada)</span></h3>
+                        <p class="text-sm opacity-70 leading-relaxed mb-4">
+                            <strong>El dilema:</strong> ¿Cómo ofrecer variedad con poco capital?
+                        </p>
+                        <p class="text-sm opacity-70 leading-relaxed mb-6">
+                            <strong>La Estrategia Latido:</strong> Apostamos fuerte a 4 siluetas ganadoras validadas por el fundador en el clima tropical. 
+                            <br><br>
+                            La variedad no vendrá de moldes costosos, sino de <strong>Ediciones Limitadas de Color y Estampados</strong>. Nos enfocamos en el uniforme esencial del atleta moderno: Camiseta Técnica + Short Híbrido.
+                        </p>
+                        <ul class="text-xs font-mono space-y-2 border-l-2 border-orange pl-4">
+                            <li>> Motion: El "Power Outfit" (Tee + Short). Ticket promedio alto.</li>
+                            <li>> Growth: Apelación emocional visual (Dresses & Sets).</li>
+                            <li>> Eficiencia: Mismo patrón, múltiples personalidades.</li>
+                        </ul>
+                    </div>
+
+                    <h3 class="text-2xl font-bold brand-font mb-4">Supply Chain <span class="text-sm font-light opacity-50">(Cadena de Suministro)</span></h3>
+                    <div class="flex items-center gap-4 bg-gray-50 p-4 border border-gray-200 rounded-sm">
+                        <div class="w-12 h-12 bg-carbon rounded-full flex items-center justify-center text-white font-bold text-xs">PC</div>
+                        <div>
+                            <p class="font-bold text-sm uppercase">Pichinli Partners</p>
+                            <p class="text-xs opacity-60">Sourcing Estratégico en China • QC • Logística</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Roadmap -->
+                <div class="border-l border-gray-200 pl-8 lg:pl-16">
+                    <span class="text-xs font-mono uppercase tracking-widest text-orange mb-8 block">14. Roadmap (Hoja de Ruta)</span>
+                    
+                    <div class="space-y-8 relative">
+                        <div class="absolute left-[5px] top-2 bottom-2 w-px bg-gray-200"></div>
+
+                        <div class="relative pl-8">
+                            <div class="absolute left-0 top-1.5 w-2.5 h-2.5 bg-carbon rounded-full"></div>
+                            <h4 class="font-bold text-sm uppercase">Fase 1: Fundación</h4>
+                            <span class="text-[10px] font-mono text-gray-400 block mb-1">MES 1-2</span>
+                            <p class="text-xs opacity-60">Cierre de Inversión. Pago a proveedores. Inicio producción.</p>
+                        </div>
+
+                        <div class="relative pl-8">
+                            <div class="absolute left-0 top-1.5 w-2.5 h-2.5 bg-orange rounded-full ring-4 ring-orange/20"></div>
+                            <h4 class="font-bold text-sm uppercase text-orange">Fase 2: Lanzamiento</h4>
+                            <span class="text-[10px] font-mono text-gray-400 block mb-1">MES 3-4</span>
+                            <p class="text-xs opacity-60">Llegada de mercancía. Campaña "Organic Kinetic". Ventas Live.</p>
+                        </div>
+
+                        <div class="relative pl-8">
+                            <div class="absolute left-0 top-1.5 w-2.5 h-2.5 bg-gray-300 rounded-full"></div>
+                            <h4 class="font-bold text-sm uppercase">Fase 3: Tracción</h4>
+                            <span class="text-[10px] font-mono text-gray-400 block mb-1">MES 5-8</span>
+                            <p class="text-xs opacity-60">Validación Best-Sellers. Re-inversión en stock. Micro-influencers.</p>
+                        </div>
+
+                        <div class="relative pl-8">
+                            <div class="absolute left-0 top-1.5 w-2.5 h-2.5 bg-gray-300 rounded-full"></div>
+                            <h4 class="font-bold text-sm uppercase">Fase 4: Expansión</h4>
+                            <span class="text-[10px] font-mono text-gray-400 block mb-1">MES 9-12</span>
+                            <p class="text-xs opacity-60">Ampliación línea MOTION. Evaluación Pop-up stores.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 15: FINANCIAL HORIZON (EXIT STRATEGY) - NUEVA SECCIÓN CRÍTICA -->
+    <section class="bg-carbon text-white py-24 border-t border-gray-800">
+        <div class="max-w-[1400px] mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+                
+                <!-- Text Narrative -->
+                <div class="lg:col-span-5">
+                    <span class="text-xs font-mono uppercase tracking-widest text-orange mb-4 block">15. The Vision (La Visión)</span>
+                    <h2 class="text-5xl font-bold brand-font mb-6 tracking-tight">Horizonte de<br>Salida (Exit)</h2>
+                    <p class="text-lg opacity-70 leading-relaxed mb-8">
+                        No construimos una tienda de ropa; construimos una marca de valor (Brand Equity).
+                        Nuestro objetivo es posicionar a Latido como un activo atractivo para adquisición por grandes conglomerados de retail o grupos de inversión privada en un horizonte de 5 años.
+                    </p>
+                    
+                    <div class="bg-gray-900 p-6 border border-gray-800 rounded-sm">
+                        <h4 class="font-bold text-sm uppercase mb-2 text-white">Posibles Adquirentes (Exit Scenarios)</h4>
+                        <ul class="text-xs font-mono opacity-60 space-y-2">
+                            <li>> Retail Giants (Buscando marcas de nicho "cool").</li>
+                            <li>> Private Equity Firms (Consolidación de portafolio).</li>
+                            <li>> Strategic Competitors (Absorción de mercado).</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Visual Chart: Valuation Growth -->
+                <div class="lg:col-span-7 pl-0 lg:pl-12">
+                    <div class="relative h-80 border-l border-b border-gray-700 flex items-end justify-between px-4 pb-0">
+                        
+                        <!-- Grid Lines -->
+                        <div class="absolute inset-0 grid grid-rows-4 pointer-events-none">
+                            <div class="border-t border-gray-800 w-full h-full"></div>
+                            <div class="border-t border-gray-800 w-full h-full"></div>
+                            <div class="border-t border-gray-800 w-full h-full"></div>
+                            <div class="border-t border-gray-800 w-full h-full"></div>
+                        </div>
+
+                        <!-- Bar 1: Seed (Now) -->
+                        <div class="flex flex-col items-center group w-1/4">
+                            <div class="mb-2 opacity-0 group-hover:opacity-100 transition-opacity text-xs font-bold text-orange">$50k</div>
+                            <div class="w-full mx-2 bg-gray-600 h-16 relative rounded-t-sm hover:bg-gray-500 transition-colors"></div>
+                            <div class="mt-4 text-center">
+                                <span class="block text-xs font-bold text-white">SEED</span>
+                                <span class="block text-[10px] text-gray-500">AÑO 1</span>
+                            </div>
+                        </div>
+
+                        <!-- Bar 2: Series A (Growth) -->
+                        <div class="flex flex-col items-center group w-1/4">
+                            <div class="mb-2 opacity-0 group-hover:opacity-100 transition-opacity text-xs font-bold text-orange">~$250k</div>
+                            <div class="w-full mx-2 bg-gray-500 h-32 relative rounded-t-sm hover:bg-gray-400 transition-colors"></div>
+                            <div class="mt-4 text-center">
+                                <span class="block text-xs font-bold text-white">GROWTH</span>
+                                <span class="block text-[10px] text-gray-500">AÑO 3</span>
+                            </div>
+                        </div>
+
+                        <!-- Bar 3: Exit Target -->
+                        <div class="flex flex-col items-center group w-1/4">
+                            <div class="mb-2 text-sm font-bold text-orange animate-pulse">$500k - $1M+</div>
+                            <div class="w-full mx-2 bg-gradient-to-t from-orange to-orange/80 h-64 relative rounded-t-sm shadow-[0_0_30px_rgba(255,69,0,0.4)]">
+                                <div class="absolute top-2 w-full text-center text-[10px] font-black text-black tracking-widest">TARGET EXIT</div>
+                            </div>
+                            <div class="mt-4 text-center">
+                                <span class="block text-xs font-bold text-orange">ACQUISITION</span>
+                                <span class="block text-[10px] text-gray-500">AÑO 5</span>
+                            </div>
+                        </div>
+
+                    </div>
+                    <p class="text-right text-[10px] font-mono opacity-40 mt-4">*Proyecciones basadas en múltiplos de EBITDA estándar de la industria (3x - 5x).</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 16: FOUNDER'S PLEDGE (MENSAJE FINAL) -->
+    <section class="bg-white py-24 text-center">
+        <div class="max-w-3xl mx-auto px-6">
+            <span class="text-xs font-mono uppercase tracking-widest text-orange mb-4 block">The Pledge (El Compromiso)</span>
+            <h2 class="text-4xl md:text-5xl font-black brand-font mb-8 uppercase tracking-tight">Construyendo<br>Legado</h2>
+            <p class="text-xl md:text-2xl font-light leading-relaxed mb-12 opacity-80">
+                "No construimos ropa, construimos herramientas para la vida. Latido nace de la certeza de que el diseño correcto puede elevar el potencial humano, desde los primeros pasos hasta la <strong>última repetición</strong>. Esta no es una apuesta a ciegas, es una ejecución calculada por quienes viven y respiran la necesidad del mercado. El camino está trazado. Ahora, aceleramos."
+            </p>
+            <!-- Línea de firma eliminada por solicitud -->
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-black text-white py-16 border-t-8 border-orange">
+        <div class="max-w-[1400px] mx-auto px-6 flex flex-col md:flex-row justify-between items-start md:items-center gap-12 md:gap-0">
+            <!-- SECCIÓN MODIFICADA: Logo reducido a h-5 para alineación sutil -->
+            <div class="text-left mb-0">
+                <img src="https://i.postimg.cc/BQPhyCR6/Recurso-3HYP.png" alt="Logotipo Vertical Latido" class="h-5 md:h-6 object-contain">
+            </div>
+            
+            <div class="flex-1 flex justify-center w-full md:w-auto">
+                <div class="flex gap-8 text-[10px] font-bold text-gray-400 uppercase tracking-widest">
+                    <a href="#" class="hover:text-white transition-colors">About</a>
+                    <a href="#" class="hover:text-white transition-colors">System</a>
+                    <a href="#" class="hover:text-white transition-colors">Contact</a>
+                </div>
+            </div>
+
+            <!-- NUEVA SECCIÓN DE CONTACTO REAL -->
+            <div class="text-left md:text-right">
+                <p class="text-[10px] font-mono text-orange mb-2">START A CONVERSATION</p>
+                <a href="mailto:medero341@gmail.com" class="block text-sm font-bold hover:text-orange transition-colors">medero341@gmail.com</a>
+                <a href="https://wa.me/584121992302" class="block text-xs font-mono mt-1 opacity-60 hover:opacity-100 transition-opacity">WhatsApp: +58 412 199 2302</a>
+            </div>
+        </div>
+        
+        <div class="max-w-[1400px] mx-auto px-6 mt-16 pt-8 border-t border-white/10 flex justify-between items-center text-[10px] opacity-30 font-mono">
+            <p>© 2026 LATIDO INC.</p>
+            <p>DOCUMENTO ESTRATÉGICO CONFIDENCIAL v3.7</p>
+        </div>
+    </footer>
+
+</body>
+</html>
